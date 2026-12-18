@@ -636,8 +636,6 @@ public final class ScreenHooks {
                 }
                 openFolder = opening ? f.folderId : null;
                 animatedRebuild(s, f, f.folderId, opening);
-            } else if (containingFolder(pt) != null) {
-                click();
             }
         } catch (Throwable t) {
             fail(t);
