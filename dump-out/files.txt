@@ -1,0 +1,4 @@
+dump-out/src/net/minecraft/world/item/CreativeModeTab.java
+dump-out/src/net/minecraft/world/item/CreativeModeTabs.java
+dump-out/src/net/minecraft/client/gui/screens/inventory/CreativeModeInventoryScreen.java
+dump-out/src/net/neoforged/neoforge/client/gui/CreativeTabsScreenPage.java

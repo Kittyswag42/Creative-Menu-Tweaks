@@ -1,0 +1,147 @@
+INFO:  Loaded 3 plugins
+INFO:  JVM info: Eclipse Adoptium - 21.0.13.1 - 21.0.13.1+2-LTS
+INFO:  Scanning classes from Java runtime current
+INFO:  Scanning classes from module java.base@21.0.13.1
+INFO:  Scanning classes from module java.compiler@21.0.13.1
+INFO:  Scanning classes from module java.datatransfer@21.0.13.1
+INFO:  Scanning classes from module java.desktop@21.0.13.1
+INFO:  Scanning classes from module java.instrument@21.0.13.1
+INFO:  Scanning classes from module java.logging@21.0.13.1
+INFO:  Scanning classes from module java.management@21.0.13.1
+INFO:  Scanning classes from module java.management.rmi@21.0.13.1
+INFO:  Scanning classes from module java.naming@21.0.13.1
+INFO:  Scanning classes from module java.net.http@21.0.13.1
+INFO:  Scanning classes from module java.prefs@21.0.13.1
+INFO:  Scanning classes from module java.rmi@21.0.13.1
+INFO:  Scanning classes from module java.scripting@21.0.13.1
+INFO:  Scanning classes from module java.se@21.0.13.1
+INFO:  Scanning classes from module java.security.jgss@21.0.13.1
+INFO:  Scanning classes from module java.security.sasl@21.0.13.1
+INFO:  Scanning classes from module java.smartcardio@21.0.13.1
+INFO:  Scanning classes from module java.sql@21.0.13.1
+INFO:  Scanning classes from module java.sql.rowset@21.0.13.1
+INFO:  Scanning classes from module java.transaction.xa@21.0.13.1
+INFO:  Scanning classes from module java.xml@21.0.13.1
+INFO:  Scanning classes from module java.xml.crypto@21.0.13.1
+INFO:  Scanning classes from module jdk.accessibility@21.0.13.1
+INFO:  Scanning classes from module jdk.attach@21.0.13.1
+INFO:  Scanning classes from module jdk.charsets@21.0.13.1
+INFO:  Scanning classes from module jdk.compiler@21.0.13.1
+INFO:  Scanning classes from module jdk.crypto.cryptoki@21.0.13.1
+INFO:  Scanning classes from module jdk.crypto.ec@21.0.13.1
+INFO:  Scanning classes from module jdk.dynalink@21.0.13.1
+INFO:  Scanning classes from module jdk.editpad@21.0.13.1
+INFO:  Scanning classes from module jdk.hotspot.agent@21.0.13.1
+INFO:  Scanning classes from module jdk.httpserver@21.0.13.1
+INFO:  Scanning classes from module jdk.incubator.vector@21.0.13.1
+INFO:  Scanning classes from module jdk.internal.ed@21.0.13.1
+INFO:  Scanning classes from module jdk.internal.jvmstat@21.0.13.1
+INFO:  Scanning classes from module jdk.internal.le@21.0.13.1
+INFO:  Scanning classes from module jdk.internal.opt@21.0.13.1
+INFO:  Scanning classes from module jdk.internal.vm.ci@21.0.13.1
+INFO:  Scanning classes from module jdk.internal.vm.compiler@21.0.13.1
+INFO:  Scanning classes from module jdk.internal.vm.compiler.management@21.0.13.1
+INFO:  Scanning classes from module jdk.jartool@21.0.13.1
+INFO:  Scanning classes from module jdk.javadoc@21.0.13.1
+INFO:  Scanning classes from module jdk.jcmd@21.0.13.1
+INFO:  Scanning classes from module jdk.jconsole@21.0.13.1
+INFO:  Scanning classes from module jdk.jdeps@21.0.13.1
+INFO:  Scanning classes from module jdk.jdi@21.0.13.1
+INFO:  Scanning classes from module jdk.jdwp.agent@21.0.13.1
+INFO:  Scanning classes from module jdk.jfr@21.0.13.1
+INFO:  Scanning classes from module jdk.jlink@21.0.13.1
+INFO:  Scanning classes from module jdk.jpackage@21.0.13.1
+INFO:  Scanning classes from module jdk.jshell@21.0.13.1
+INFO:  Scanning classes from module jdk.jsobject@21.0.13.1
+INFO:  Scanning classes from module jdk.jstatd@21.0.13.1
+INFO:  Scanning classes from module jdk.localedata@21.0.13.1
+INFO:  Scanning classes from module jdk.management@21.0.13.1
+INFO:  Scanning classes from module jdk.management.agent@21.0.13.1
+INFO:  Scanning classes from module jdk.management.jfr@21.0.13.1
+INFO:  Scanning classes from module jdk.naming.dns@21.0.13.1
+INFO:  Scanning classes from module jdk.naming.rmi@21.0.13.1
+INFO:  Scanning classes from module jdk.net@21.0.13.1
+INFO:  Scanning classes from module jdk.nio.mapmode@21.0.13.1
+INFO:  Scanning classes from module jdk.random@21.0.13.1
+INFO:  Scanning classes from module jdk.sctp@21.0.13.1
+INFO:  Scanning classes from module jdk.security.auth@21.0.13.1
+INFO:  Scanning classes from module jdk.security.jgss@21.0.13.1
+INFO:  Scanning classes from module jdk.unsupported@21.0.13.1
+INFO:  Scanning classes from module jdk.unsupported.desktop@21.0.13.1
+INFO:  Scanning classes from module jdk.xml.dom@21.0.13.1
+INFO:  Scanning classes from module jdk.zipfs@21.0.13.1
+INFO:  Scanning classes from directory /home/runner/work/creative-tab-organizer/creative-tab-organizer/dump-out/classes
+INFO:  Loading Class: net/minecraft/world/item/CreativeModeTab$TabVisibility from directory /home/runner/work/creative-tab-organizer/creative-tab-organizer/dump-out/classes
+INFO:  Loading Class: net/minecraft/world/item/CreativeModeTab$DisplayItemsGenerator from directory /home/runner/work/creative-tab-organizer/creative-tab-organizer/dump-out/classes
+INFO:  Loading Class: net/minecraft/world/item/CreativeModeTab$Type from directory /home/runner/work/creative-tab-organizer/creative-tab-organizer/dump-out/classes
+INFO:  Loading Class: net/minecraft/world/item/CreativeModeTab$Builder from directory /home/runner/work/creative-tab-organizer/creative-tab-organizer/dump-out/classes
+INFO:  Loading Class: net/minecraft/world/item/CreativeModeTab$ItemDisplayBuilder from directory /home/runner/work/creative-tab-organizer/creative-tab-organizer/dump-out/classes
+INFO:  Loading Class: net/minecraft/world/item/CreativeModeTab$ItemDisplayParameters from directory /home/runner/work/creative-tab-organizer/creative-tab-organizer/dump-out/classes
+INFO:  Loading Class: net/minecraft/world/item/CreativeModeTab$Output from directory /home/runner/work/creative-tab-organizer/creative-tab-organizer/dump-out/classes
+INFO:  Loading Class: net/minecraft/world/item/CreativeModeTab from directory /home/runner/work/creative-tab-organizer/creative-tab-organizer/dump-out/classes
+INFO:  Loading Class: net/minecraft/world/item/CreativeModeTabs from directory /home/runner/work/creative-tab-organizer/creative-tab-organizer/dump-out/classes
+INFO:  Loading Class: net/minecraft/world/item/CreativeModeTab$Row from directory /home/runner/work/creative-tab-organizer/creative-tab-organizer/dump-out/classes
+INFO:  Loading Class: net/minecraft/client/gui/screens/inventory/CreativeModeInventoryScreen$SlotWrapper from directory /home/runner/work/creative-tab-organizer/creative-tab-organizer/dump-out/classes
+INFO:  Loading Class: net/minecraft/client/gui/screens/inventory/CreativeModeInventoryScreen$ItemPickerMenu from directory /home/runner/work/creative-tab-organizer/creative-tab-organizer/dump-out/classes
+INFO:  Loading Class: net/minecraft/client/gui/screens/inventory/CreativeModeInventoryScreen$CustomCreativeSlot from directory /home/runner/work/creative-tab-organizer/creative-tab-organizer/dump-out/classes
+INFO:  Loading Class: net/minecraft/client/gui/screens/inventory/CreativeModeInventoryScreen from directory /home/runner/work/creative-tab-organizer/creative-tab-organizer/dump-out/classes
+INFO:  Loading Class: net/neoforged/neoforge/client/gui/CreativeTabsScreenPage from directory /home/runner/work/creative-tab-organizer/creative-tab-organizer/dump-out/classes
+INFO:  Loading Class: java/lang/invoke/MethodHandles$Lookup from module java.base@21.0.13.1
+INFO:  Loading Class: java/lang/invoke/MethodHandles from module java.base@21.0.13.1
+INFO:  Preprocessing class net/minecraft/world/item/CreativeModeTab
+INFO:  Preprocessing class net/minecraft/world/item/CreativeModeTabs
+INFO:     Loading Class: java/lang/Object from module java.base@21.0.13.1
+INFO:     Loading Class: java/lang/Record from module java.base@21.0.13.1
+INFO:     Loading Class: java/lang/Enum from module java.base@21.0.13.1
+INFO:     Loading Class: java/lang/constant/Constable from module java.base@21.0.13.1
+INFO:     Loading Class: java/lang/Comparable from module java.base@21.0.13.1
+INFO:     Loading Class: java/io/Serializable from module java.base@21.0.13.1
+INFO:  Preprocessing class net/minecraft/client/gui/screens/inventory/CreativeModeInventoryScreen
+INFO:  Preprocessing class net/neoforged/neoforge/client/gui/CreativeTabsScreenPage
+INFO:  ... done
+INFO:  ... done
+INFO:  ... done
+INFO:  ... done
+INFO:  Decompiling class net/minecraft/world/item/CreativeModeTab
+INFO:  Decompiling class net/minecraft/world/item/CreativeModeTabs
+INFO:  Decompiling class net/minecraft/client/gui/screens/inventory/CreativeModeInventoryScreen
+INFO:  Decompiling class net/neoforged/neoforge/client/gui/CreativeTabsScreenPage
+INFO:        Loading Class: java/util/ArrayList from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/Comparator from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/HashSet from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/List from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/SequencedCollection from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/Collection from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/function/Function from module java.base@21.0.13.1
+INFO:        Loading Class: java/lang/Iterable from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/Set from module java.base@21.0.13.1
+INFO:        Loading Class: java/lang/Cloneable from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/AbstractSet from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/AbstractCollection from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/RandomAccess from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/AbstractList from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/function/Supplier from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/function/ToIntFunction from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/stream/Stream from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/function/Predicate from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/Optional from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/function/Consumer from module java.base@21.0.13.1
+INFO:        Loading Class: java/lang/IllegalStateException from module java.base@21.0.13.1
+INFO:        Loading Class: java/lang/RuntimeException from module java.base@21.0.13.1
+INFO:        Loading Class: java/lang/Exception from module java.base@21.0.13.1
+INFO:  ... done
+INFO:           Loading Class: java/lang/IllegalArgumentException from module java.base@21.0.13.1
+INFO:           Loading Class: java/lang/Math from module java.base@21.0.13.1
+INFO:        Loading Class: java/lang/String from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/Objects from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/OptionalInt from module java.base@21.0.13.1
+INFO:  ... done
+INFO:        Loading Class: java/util/Locale from module java.base@21.0.13.1
+INFO:        Loading Class: java/lang/Integer from module java.base@21.0.13.1
+INFO:  ... done
+INFO:        Loading Class: java/util/HashMap from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/Map from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/AbstractMap from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/stream/IntStream from module java.base@21.0.13.1
+INFO:        Loading Class: java/util/function/IntFunction from module java.base@21.0.13.1
+INFO:  ... done

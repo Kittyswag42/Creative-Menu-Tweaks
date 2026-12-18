@@ -1,0 +1,6 @@
+build/moddev/artifacts/neoforge-21.1.266-merged.jar
+build/moddev/artifacts/neoforge-21.1.266.jar
+/home/runner/.gradle/caches/neoformruntime/intermediate_results/rename_900e060dfd03bf00171fda57546d0fd3d4e9962a_output.jar
+/home/runner/.gradle/caches/neoformruntime/intermediate_results/compiledWithNeoForge_b9a69792095a5b2251bf21c228e92f47ecdac7ed_output.jar
+/home/runner/.gradle/caches/neoformruntime/intermediate_results/sourcesAndCompiledWithNeoForge_e130afc0b5e647c5b125f2159ae38fdbbb123d05_output.jar
+/home/runner/.gradle/caches/neoformruntime/intermediate_results/recompile_310a3a2507efde47b62378ad98d5a170cd21ae56_output.jar
