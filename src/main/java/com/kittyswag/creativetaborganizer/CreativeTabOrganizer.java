@@ -16,5 +16,6 @@ public class CreativeTabOrganizer {
         NeoForge.EVENT_BUS.addListener(ScreenHooks::onKey);
         NeoForge.EVENT_BUS.addListener(ScreenHooks::onChar);
         NeoForge.EVENT_BUS.addListener(ScreenHooks::onRender);
+        NeoForge.EVENT_BUS.addListener(ScreenHooks::onBackground);
     }
 }
