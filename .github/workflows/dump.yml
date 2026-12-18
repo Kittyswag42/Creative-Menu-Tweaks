@@ -1,0 +1,43 @@
+name: dump
+on:
+  push:
+    branches: [dump]
+permissions:
+  contents: write
+jobs:
+  dump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.10.2"
+      - run: gradle build --no-daemon
+      - name: Extract creative screen classes
+        run: |
+          mkdir -p dump-out/classes
+          : > dump-out/jars.txt
+          for j in $(find build ~/.gradle -name '*.jar' 2>/dev/null); do
+            if unzip -l "$j" 2>/dev/null | grep -q 'net/minecraft/client/gui/screens/inventory/CreativeModeInventoryScreen.class'; then
+              echo "$j" >> dump-out/jars.txt
+            fi
+          done
+          cat dump-out/jars.txt
+          J=$(head -1 dump-out/jars.txt)
+          unzip -q -o "$J" 'net/minecraft/client/gui/screens/inventory/CreativeModeInventoryScreen*' 'net/minecraft/world/item/CreativeModeTab*' 'net/neoforged/neoforge/client/gui/CreativeTabsScreenPage*' -d dump-out/classes || true
+          curl -fL -o vf.jar https://github.com/Vineflower/vineflower/releases/download/1.10.1/vineflower-1.10.1.jar || echo "vineflower download failed" > dump-out/error.txt
+          mkdir -p dump-out/src
+          java -jar vf.jar -dgs=1 dump-out/classes dump-out/src > dump-out/vf.log 2>&1 || true
+          find dump-out/src -type f | head -50 > dump-out/files.txt
+      - name: Commit dump
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          rm -rf dump-out/classes
+          git add -f dump-out
+          git commit -m "Dump creative screen source [skip ci]" || echo "nothing"
+          git push

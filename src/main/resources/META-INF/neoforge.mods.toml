@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="creativetaborganizer"
+version="0.1.0"
+displayName="Creative Tab Organizer"
+description='Drag creative tabs together into folders. Folders show a 2x2 icon grid, slide open to reveal their tabs, can be renamed, and are remembered across worlds.'
+
+[[dependencies.creativetaborganizer]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.creativetaborganizer]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="CLIENT"
