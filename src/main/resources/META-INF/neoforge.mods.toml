@@ -3,21 +3,35 @@ loaderVersion="[4,)"
 license="MIT"
 
 [[mods]]
-modId="creativetaborganizer"
-version="0.1.0"
-displayName="Creative Tab Organizer"
-description='Drag creative tabs together into folders. Folders show a 2x2 icon grid, slide open to reveal their tabs, can be renamed, and are remembered across worlds.'
+modId="creativemenutweaks"
+version="1.0.0"
+displayName="Creative Menu Tweaks"
+description='Drag creative tabs together into folders that can be renamed and are remembered across worlds, and press Ctrl+C on an item to copy its ID (like minecraft:oak_log). Copying needs advanced tooltips (F3+H) on.'
 
-[[dependencies.creativetaborganizer]]
+[[dependencies.creativemenutweaks]]
 modId="neoforge"
 type="required"
 versionRange="[21.1.0,)"
 ordering="NONE"
 side="CLIENT"
 
-[[dependencies.creativetaborganizer]]
+[[dependencies.creativemenutweaks]]
 modId="minecraft"
 type="required"
 versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.creativemenutweaks]]
+modId="creativetaborganizer"
+type="incompatible"
+reason="Creative Menu Tweaks already includes this mod. Remove the old jar."
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.creativemenutweaks]]
+modId="itemidcopier"
+type="incompatible"
+reason="Creative Menu Tweaks already includes this mod. Remove the old jar."
 ordering="NONE"
 side="CLIENT"

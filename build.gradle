@@ -3,9 +3,9 @@ plugins {
     id 'net.neoforged.moddev' version '2.0.78'
 }
 
-version = "0.2.1"
-group = 'com.kittyswag.creativetaborganizer'
-base { archivesName = 'creative-tab-organizer' }
+version = "1.0.0"
+group = 'com.kittyswag.creativemenutweaks'
+base { archivesName = 'creative-menu-tweaks' }
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
@@ -15,7 +15,7 @@ neoForge {
         client { client() }
     }
     mods {
-        creativetaborganizer { sourceSet sourceSets.main }
+        creativemenutweaks { sourceSet sourceSets.main }
     }
 }
 

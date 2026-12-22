@@ -1,6 +1,6 @@
-package com.kittyswag.creativetaborganizer;
+package com.kittyswag.creativemenutweaks;
 
-import com.kittyswag.creativetaborganizer.OrganizerConfig.Entry;
+import com.kittyswag.creativemenutweaks.OrganizerConfig.Entry;
 import com.mojang.logging.LogUtils;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
@@ -134,7 +134,7 @@ public final class ScreenHooks {
             selectedField.setAccessible(true);
         } catch (Throwable t) {
             enabled = false;
-            LOG.error("Creative Tab Organizer could not reach the creative screen and is turned off", t);
+            LOG.error("Creative Menu Tweaks tab folders could not reach the creative screen and are turned off", t);
         }
     }
 
@@ -143,7 +143,7 @@ public final class ScreenHooks {
 
     private static void fail(Throwable t) {
         enabled = false;
-        LOG.error("Creative Tab Organizer hit an error and turned itself off for this session", t);
+        LOG.error("Creative Menu Tweaks tab folders hit an error and were turned off for this session", t);
     }
 
     private static void click() {

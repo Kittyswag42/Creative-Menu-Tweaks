@@ -1,4 +1,4 @@
-package com.kittyswag.creativetaborganizer;
+package com.kittyswag.creativemenutweaks;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -46,6 +46,11 @@ public final class OrganizerConfig {
     }
 
     private static Path file() {
+        return FMLPaths.CONFIGDIR.get().resolve("creativemenutweaks.json");
+    }
+
+    /** Layout file of the old standalone Creative Tab Organizer mod, read when there is no new file yet. */
+    private static Path legacyFile() {
         return FMLPaths.CONFIGDIR.get().resolve("creativetaborganizer.json");
     }
 
@@ -54,12 +59,13 @@ public final class OrganizerConfig {
         loaded = true;
         try {
             Path p = file();
+            if (!Files.exists(p)) p = legacyFile();
             if (Files.exists(p)) {
                 Data d = GSON.fromJson(Files.readString(p), Data.class);
                 if (d != null && d.layout != null) data = d;
             }
         } catch (Exception ex) {
-            LOG.warn("Could not read creativetaborganizer.json, starting with an empty layout", ex);
+            LOG.warn("Could not read the saved tab layout, starting with an empty layout", ex);
         }
     }
 
@@ -67,7 +73,7 @@ public final class OrganizerConfig {
         try {
             Files.writeString(file(), GSON.toJson(data));
         } catch (Exception ex) {
-            LOG.warn("Could not write creativetaborganizer.json", ex);
+            LOG.warn("Could not write creativemenutweaks.json", ex);
         }
     }
 

@@ -1,4 +1,4 @@
-package com.kittyswag.creativetaborganizer;
+package com.kittyswag.creativemenutweaks;
 
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
